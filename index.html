@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowGoddess | Premium Beauty Redefined</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --primary: #ff85a2;
+            --secondary: #ffd6e0;
+            --accent: #ff4785;
+            --dark: #2a2a2a;
+            --light: #fff9fb;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--light);
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+        
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .testimonial-card {
+            background: linear-gradient(145deg, #ffffff 0%, #fff9fb 100%);
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .btn-primary {
+            background-color: var(--accent);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(255, 71, 133, 0.3);
+        }
+        
+        .nav-link:hover {
+            color: var(--accent);
+        }
+        
+        .scroll-fade {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease;
+        }
+        
+        .scroll-fade.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center">
+                        <span class="text-2xl font-bold text-pink-600" style="font-family: 'Montserrat', sans-serif; letter-spacing: 1px;">NYKAA</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="nav-link text-gray-700 hover:text-pink-500 font-medium transition">Shop</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-pink-500 font-medium transition">Brands</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-pink-500 font-medium transition">Beauty Book</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-pink-500 font-medium transition">Offers</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="text-gray-700 hover:text-pink-500">
+                        <i data-feather="search"></i>
+                    </a>
+                    <a href="#" class="text-gray-700 hover:text-pink-500">
+                        <i data-feather="heart"></i>
+                    </a>
+                    <a href="#" class="text-gray-700 hover:text-pink-500">
+                        <i data-feather="shopping-bag"></i>
+                    </a>
+                    <a href="#" class="text-gray-700 hover:text-pink-500">
+                        <i data-feather="user"></i>
+                    </a>
+                </div>
+                <button class="md:hidden">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient relative overflow-hidden">
+        <div id="vanta-bg" class="absolute inset-0"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl md:text-6xl font-serif font-bold text-white mb-6">Discover Beauty With <span class="text-pink-800">Nykaa</span></h1>
+                    <p class="text-xl text-white mb-8">Premium beauty products curated for your unique radiance. Limited edition summer collection now available.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="#" class="btn-primary text-white font-bold py-3 px-8 rounded-full inline-flex items-center justify-center">
+                            Shop Now <i data-feather="arrow-right" class="ml-2"></i>
+                        </a>
+                        <a href="#" class="bg-white text-pink-600 font-bold py-3 px-8 rounded-full inline-flex items-center justify-center">
+                            Explore <i data-feather="compass" class="ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="http://static.photos/cosmetic/1024x576/42" alt="Beauty Products" class="rounded-xl shadow-2xl transform rotate-3 hover:rotate-0 transition duration-500">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-lg shadow-lg">
+                        <span class="text-xs font-bold text-pink-600">NEW ARRIVAL</span>
+                        <p class="font-bold">Summer Glow Collection</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Showcase -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-serif font-bold text-center mb-12 scroll-fade">Trusted by Premium Brands</h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <div class="flex items-center justify-center p-4 bg-gray-50 rounded-lg h-24">
+                    <span class="font-bold text-gray-700">L'Oréal</span>
+                </div>
+                <div class="flex items-center justify-center p-4 bg-gray-50 rounded-lg h-24">
+                    <span class="font-bold text-gray-700">MAC</span>
+                </div>
+                <div class="flex items-center justify-center p-4 bg-gray-50 rounded-lg h-24">
+                    <span class="font-bold text-gray-700">Estée Lauder</span>
+                </div>
+                <div class="flex items-center justify-center p-4 bg-gray-50 rounded-lg h-24">
+                    <span class="font-bold text-gray-700">NARS</span>
+                </div>
+                <div class="flex items-center justify-center p-4 bg-gray-50 rounded-lg h-24">
+                    <span class="font-bold text-gray-700">Huda Beauty</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center mb-12">
+                <h2 class="text-3xl font-serif font-bold scroll-fade">Trending This Week</h2>
+                <a href="#" class="text-pink-600 font-medium flex items-center">
+                    View All <i data-feather="chevron-right" class="ml-1"></i>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Product Cards -->
+                <!-- Add product cards here as in your original code -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Beauty Tips Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-serif font-bold text-center mb-12 scroll-fade">Beauty Secrets</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md scroll-fade">
+                    <img src="http://static.photos/cosmetic/640x360/201" alt="Beauty Tip" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs text-pink-600 font-bold">SKINCARE</span>
+                        <h3 class="font-bold mt-2">5 Steps to Glowing Skin</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Discover our dermatologist-approved routine for radiant skin all year round.</p>
+                        <a href="#" class="text-pink-600 font-medium text-sm mt-4 inline-flex items-center">
+                            Read More <i data-feather="chevron-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md scroll-fade" style="transition-delay: 0.2s">
+                    <img src="http://static.photos/cosmetic/640x360/202" alt="Beauty Tip" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs text-pink-600 font-bold">MAKEUP</span>
+                        <h3 class="font-bold mt-2">Perfect Everyday Makeup</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Learn how to achieve a natural, flawless look with just a few essentials.</p>
+                        <a href="#" class="text-pink-600 font-medium text-sm mt-4 inline-flex items-center">
+                            Read More <i data-feather="chevron-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md scroll-fade" style="transition-delay: 0.4s">
+                    <img src="http://static.photos/cosmetic/640x360/203" alt="Beauty Tip" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs text-pink-600 font-bold">HAIRCARE</span>
+                        <h3 class="font-bold mt-2">Secrets to Healthy Hair</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Get shiny, strong, and frizz-free hair with these pro tips.</p>
+                        <a href="#" class="text-pink-600 font-medium text-sm mt-4 inline-flex items-center">
+                            Read More <i data-feather="chevron-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-600">
+            <p>&copy; 2025 GlowGoddess (Inspired by Nykaa). All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Feather Init -->
+    <script>
+        feather.replace();
+
+        VANTA.WAVES({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0xff85a2
+        });
+
+        const scrollElements = document.querySelectorAll(".scroll-fade");
+        window.addEventListener("scroll", () => {
+            scrollElements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    el.classList.add("active");
+                }
+            });
+        });
+    </script>
+</body>
+</html>
